@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'lk.aipulse'
+    compileSdk 35
+    defaultConfig { applicationId 'lk.aipulse'; minSdk 26; targetSdk 35; versionCode 4; versionName '4.0.0' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

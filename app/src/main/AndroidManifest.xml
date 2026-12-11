@@ -1,0 +1,32 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <queries>
+        <package android:name="com.anthropic.claude"/>
+        <package android:name="com.openai.chatgpt"/>
+        <package android:name="com.google.android.apps.bard"/>
+        <package android:name="com.microsoft.copilot"/>
+        <package android:name="ai.perplexity.app.android"/>
+        <package android:name="com.poe.android"/>
+        <package android:name="ai.x.grok"/>
+        <package android:name="com.deepseek.chat"/>
+        <package android:name="ai.character.app"/>
+        <package android:name="com.facebook.stella"/>
+        <package android:name="ai.mistral.chat"/>
+        <package android:name="ai.qwenlm.chat.android"/>
+        <package android:name="com.google.android.apps.labs.language.tailwind"/>
+    </queries>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="AI Pulse" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:theme="@style/AppTheme" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <receiver android:name=".PulseWidget" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/pulse_widget"/>
+        </receiver>
+        <service android:name=".WidgetRows" android:permission="android.permission.BIND_REMOTEVIEWS" android:exported="false"/>
+        <service android:name=".SyncJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true"/>
+    </application>
+</manifest>

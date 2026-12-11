@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="8dp" android:background="@drawable/widget_bg">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+<ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/pulse_logo" android:contentDescription="AI Pulse"/>
+<TextView android:id="@+id/open" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="36dp" android:gravity="center_vertical" android:paddingStart="4dp" android:text="AI Pulse" android:textStyle="bold" android:textColor="#F5F7FA" android:textSize="13sp" android:maxLines="1" android:ellipsize="end"/>
+<TextView android:id="@+id/refresh" android:layout_width="36dp" android:layout_height="36dp" android:gravity="center" android:text="↻" android:contentDescription="Refresh usage" android:textColor="#78DBB5" android:textSize="22sp"/>
+</LinearLayout>
+<ListView android:id="@+id/account_list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:divider="#39404A" android:dividerHeight="1dp" android:scrollbars="vertical"/>
+<TextView android:id="@+id/widget_empty" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="Open to connect" android:textColor="#B7BFCD" android:textSize="12sp"/>
+<TextView android:id="@+id/widget_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open AI Pulse" android:textColor="#B7BFCD" android:textSize="10sp" android:maxLines="1" android:ellipsize="end"/>
+<TextView android:id="@+id/widget_sync" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#B7BFCD" android:textSize="10sp" android:maxLines="1" android:ellipsize="end"/>
+</LinearLayout>
